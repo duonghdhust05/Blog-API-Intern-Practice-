@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+
+# Environment Variables & Secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+
+# Build & Compilation Outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Prisma Generated Client
+src/generated/prisma/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs & Code Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# AI Assistant & Local Tooling Cache
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
+
+# Temporary & Archive Files
+*.zip
+*.tar.gz
+*.rar
+
+# API Testing Tools & Bruno
+bruno/
+.bruno/
+
+# SQL, CSS
+*.sql
+*.css
